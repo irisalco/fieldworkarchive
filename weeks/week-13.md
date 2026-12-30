@@ -10,22 +10,11 @@ permalink: /weeks/week-13/
 > 延續其中的提案，讓裝置變得完善。在思考葬禮之於植物的意義。
 
 ## TRACE｜痕跡
-
-放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
+改變乾燥方式、撰寫文本
 ![ppt1]({{ '/assets/images/15.JPG' | relative_url }})
 ![ppt1]({{ '/assets/images/13.JPG' | relative_url }})
 ![ppt1]({{ '/assets/images/13A.JPG' | relative_url }})
 ![ppt1]({{ '/assets/images/15B.JPG' | relative_url }})
 
-## FRICTION｜摩擦
 
-描述一個沒有如預期發生的瞬間。
-
-## CONNECTION｜連結
-
-選擇本週閱讀或課堂案例中的一個概念。它如何改變你對上述瞬間的理解？
-
-## NEXT MOVE｜下一步
-
-如果把這個發現轉化成工具、介面、規則、身體技術或作品，你下一步會測試什麼？
 
