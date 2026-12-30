@@ -19,13 +19,13 @@ permalink: /weeks/week-12/
 
 
 
+
 小孩、靈媒、收集垃圾的人、邊緣人。我覺得最有趣的是靈媒的設定。
 <br>
 我們賦予了USE另一層涵義，成為Universal Spatial Enclosure。指普遍性空間圈占主義。
 
 ## FRICTION｜摩擦
-
-描述一個沒有如預期發生的瞬間。
+組員的價值觀和性格都不同，建構世界的方式也差異頗大。
 
 
 ## CONNECTION｜連結
