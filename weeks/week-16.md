@@ -49,7 +49,14 @@ permalink: /weeks/week-16/
 4. 實際運作或觀眾經驗
 5. 影片、聲音或互動版本連結
 
-
+ ![ppt1]({{ '/assets/images/16.jpg' |relative_url}}) 
+  ![ppt1]({{ '/assets/images/16A.jpg' |relative_url }})
+   ![ppt1]({{ '/assets/images/16B.jpg' |relative_url }})
+    ![ppt1]({{ '/assets/images/16C.jpg' |relative_url}}) 
+    ![ppt1]({{ '/assets/images/16G.jpg' |relative_url}}) 
+    ![ppt1]({{ '/assets/images/16F.jpg' |relative_url}}) 
+    
+    
 
 
 
@@ -65,6 +72,9 @@ permalink: /weeks/week-16/
 
 在最後加入了萃取精油的部分，是希望能賦予這些雜草更多的能動性，一開始構想的太銳利太粗暴了，如果不僅僅是入殮的屍體與葬禮呢？懷著這樣的心情做了訃告。訃告中我最喜歡的其實是【治喪事宜】第一點：諸卿生不逢時，未嘗受人一滴之澆灌；歿後亦不敢攀附，謹辭花籃、花圈、盆栽及一切鮮花。
 
+    ![ppt1]({{ '/assets/images/16D.jpg' |relative_url}}) 
+    ![ppt1]({{ '/assets/images/16E.jpg' |relative_url}}) 
+    
 
 
 
