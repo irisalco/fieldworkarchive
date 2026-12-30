@@ -29,6 +29,7 @@ https://www.theshed.org/program/142-ian-cheng-life-after-bob
 ## FRICTION｜摩擦
 
 life after bob的場景切換速度很快，各種事件紛至沓來，即使慣於快節奏仍需要費點腦力理解劇情。蠻喜歡會不斷變動的劇情，像是真的人生一樣。
+<br>整個表現手法有點像愛死機器人第一季第三集，非常好看，很推。
 
 
 
