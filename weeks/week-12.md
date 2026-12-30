@@ -22,8 +22,8 @@ permalink: /weeks/week-12/
 
 小孩、靈媒、收集垃圾的人、邊緣人。我覺得最有趣的是靈媒的設定。
 <br>
-不能用"USE"這個詞，但我們賦予了USE另一層涵義，成為Universal Spatial Enclosure。指普遍性空間圈占主義。
-將星屑 (Star Shit)當成交通工具，用過即毀。
+將星屑 (Star Shit)當成交通工具，用過即毀。不能用"USE"這個詞，但我們賦予了USE另一層涵義，成為Universal Spatial Enclosure。指普遍性空間圈占主義。
+
 ## FRICTION｜摩擦
 組員的價值觀和性格都不同，建構世界的方式也差異頗大。
 
