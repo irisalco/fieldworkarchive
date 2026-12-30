@@ -7,12 +7,12 @@ permalink: /weeks/week-10/
 
 # 生態時鐘
 
-> 請保留具體的現場、材料、語句或身體感受。
+> 
+處於種哲學中不斷回返的狀態
 
 ## TRACE｜痕跡
 
 
-處於種哲學中不斷回返的狀態，
 Life After BOB: The Chalice Study
 https://www.theshed.org/program/142-ian-cheng-life-after-bob
 被奪取和被竄改的人生
