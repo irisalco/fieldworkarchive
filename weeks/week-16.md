@@ -52,7 +52,7 @@ permalink: /weeks/week-16/
 
 ![ppt1]({{ '/assets/images/16A.JPG' | relative_url }})
 
-![ppt1]({{ '/assets/images/16B.JPG' | relative_url }})
+![ppt1]({{ '/assets/images/16B.jpeg' | relative_url }})
 
 ![ppt1]({{ '/assets/images/16C.JPG' | relative_url }})
 
