@@ -7,7 +7,7 @@ permalink: /weeks/week-12/
 
 # 提袋與非線性敘事
 
-> 請保留具體的現場、材料、語句或身體感受。
+> 說一個故事
 
 ## TRACE｜痕跡
 ![ppt1]({{ '/assets/images/12.JPG' | relative_url }})
