@@ -31,11 +31,15 @@ permalink: /weeks/week-09/
 放入草圖、結構圖、介面畫面、製作過程及實際測試照片。
 
 若有影片、聲音或互動版本，請附上連結。
-
+![ppt3]({{ '/assets/images/w8.JPG' |relative_url }}) ![ppt3]({{ '/assets/images/w8-1.JPG' |relative_url }}) ![ppt3]({{ '/assets/images/w8-2.JPG' |relative_url }}) ![ppt3]({{ '/assets/images/w8-3.JPG' |relative_url }}) ![ppt3]({{ '/assets/images/w8-4.JPG' |relative_url }}) ![ppt3]({{ '/assets/images/w8-5.JPG' |relative_url }}) ![ppt3]({{ '/assets/images/w8-6.JPG' |relative_url }}) ![ppt3]({{ '/assets/images/w8-7.JPG' |relative_url }}) ![ppt3]({{ '/assets/images/w8-8.JPG' |relative_url }}) ![ppt3]({{ '/assets/images/w8-9.JPG' |relative_url }})
 ## FIELD TEST｜一次具體測試
 
 選擇測試過程中的一個具體事件。
+<br>
 令人意外的是，大花咸豐草和酢漿草是最難保持鮮綠的植物，似乎是因為葉片的草酸濃度不同。
+<br>
+雜草即使被封裝也拒絕被馴服，每株植物都有自己的個性。
+
 
 ## ILLUMINATES / OBSCURES｜照亮與遮蔽
 
