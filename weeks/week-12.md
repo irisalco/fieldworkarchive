@@ -10,6 +10,13 @@ permalink: /weeks/week-12/
 > 請保留具體的現場、材料、語句或身體感受。
 
 ## TRACE｜痕跡
+![ppt1]({{ '/assets/images/12.JPG' | relative_url }})
+
+
+![ppt1]({{ '/assets/images/12A.JPG' | relative_url }})
+
+
+
 
 
 小孩、靈媒、收集垃圾的人、邊緣人。我覺得最有趣的是靈媒的設定。
