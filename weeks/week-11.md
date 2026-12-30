@@ -13,6 +13,7 @@ permalink: /weeks/week-11/
 
 
 在課堂中剝除了蛋殼，卵殼膜仍附著其上，想讓去除卵殼膜的過程本身成為時鐘。
+![ppt1]({{ '/assets/images/11.JPG' | relative_url }})
 
 ## FRICTION｜摩擦
 
