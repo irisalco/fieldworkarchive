@@ -20,7 +20,7 @@ https://www.theshed.org/program/142-ian-cheng-life-after-bob
 
 <br> 香水再聞
 <br> 經過幾周的沉澱後，土臭素在這支香水的開頭變得明顯，是一隻清新氣味逐漸轉化為溫和木質調的香。(發現我幾乎沒有用到前調的精油，多為中後調)
-
+<br> 
 
 ## FRICTION｜摩擦
 
